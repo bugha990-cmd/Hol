@@ -1,0 +1,12 @@
+-- BrainrotAdmin.lua
+-- Pega aquí el código que compartiste.
+-- Nota: Tu código original quedó truncado en algunos puntos (por ejemplo "...end)local"
+-- y necesita insertar saltos de línea entre secciones para que Lua lo interprete.
+--
+-- Usa este archivo como base y corrige esas uniones, por ejemplo:
+-- end
+-- local character = ...
+--
+-- También:
+-- end
+-- local Players = game:GetService("Players")
